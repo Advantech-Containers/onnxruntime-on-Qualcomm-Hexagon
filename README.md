@@ -1,8 +1,8 @@
 # ONNX Runtime on Qualcomm Hexagon
 
-**Version:** 2.0
+**Version:** 3.0
 
-**Release Date:** May 2026
+**Release Date:** December 2026
 
 **Copyright:** © 2026 Advantech Corporation. All rights reserved.
 
@@ -43,7 +43,7 @@ This document describes how to validate the Qualcomm NPU-enabled ONNX Runtime co
 | Component             | Version | Description                                                                     |
 | --------------------- | ------- | ------------------------------------------------------------------------------- |
 | Ubuntu                | 24.04   | Guest OS                                                                        |
-| Python                | 3.10    | Runtime environment                                                             |
+| Python                | 3.12    | Runtime environment                                                             |
 | ONNX Runtime          | 1.24.4  | ONNX core inference engine for executing ONNX models                            |
 | ONNX Runtime QNN      | 2.3.0   | Plugin execution provider enable Qualcomm GPU/NPU acceleration                  |
 | QAIRT (QNN SDK)       | 2.47.0  | Qualcomm AI Runtime backend library                                             |
@@ -55,7 +55,7 @@ This document describes how to validate the Qualcomm NPU-enabled ONNX Runtime co
 Clone the project:
 - On the PC
 ```
-git clone https://github.com/Advantech-EdgeSync-Containers/onnxruntime-on-Qualcomm-Hexagon.git
+git clone https://github.com/Advantech-Containers/onnxruntime-on-Qualcomm-Hexagon.git
 scp -r ./onnxruntime-on-Qualcomm-Hexagon-main\ <username>@<development-board-ip>:/home/<username>/
 ```
 - On device (AOM-2721, AIR-055, AFE-A503, ...)

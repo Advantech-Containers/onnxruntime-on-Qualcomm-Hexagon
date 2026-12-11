@@ -1,0 +1,23 @@
+services:
+  onnxruntime-on-qualcomm-hexagon:
+    image: harbor.edgesync.cloud/nycu-cosmos-lab/onnxruntime-on-qualcomm-hexagon:v3
+    hostname: onnxruntime-on-qualcomm-hexagon
+    privileged: true
+    stdin_open: true
+    tty: true
+    # restart: unless-stopped
+    # entrypoint: ["bash"]
+    
+    environment:
+      - XDG_RUNTIME_DIR=${XDG_RUNTIME_DIR}
+      - WAYLAND_DISPLAY=wayland-1
+    volumes:
+      - /dev:/dev
+      # --- QCOM LIB ---
+      - /usr/lib/:/opt/qcom-lib:ro
+      - /usr/share/qcom:/usr/share/qcom:ro
+      # --- Weston / X11 ---
+      - /usr/share/X11:/usr/share/X11
+      - ${XDG_RUNTIME_DIR}:${XDG_RUNTIME_DIR}
+      # --- User Data ---
+      - ./workspace:/workspace/
